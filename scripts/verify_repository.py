@@ -95,7 +95,7 @@ def verify_privacy() -> None:
     ]
     suffixes = {
         ".md", ".tex", ".bib", ".py", ".yml", ".yaml", ".txt",
-        ".json", ".cff", ".toml", ".sh",
+        ".json", ".cff", ".toml", ".sh", ".html",
     }
     for path in ROOT.rglob("*"):
         relative = path.relative_to(ROOT)
