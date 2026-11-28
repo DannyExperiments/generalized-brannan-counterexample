@@ -47,6 +47,14 @@ This is a complete negative answer to the unrestricted positive-parameter
 question. It does **not** disprove the classical theorem on
 `0<alpha,beta<=1`.
 
+## Explore the proof in 3D
+
+![A coefficient above its endpoint bound](visualization/proof.gif)
+
+At x = −1 the height is 40/686. At x = +1 it is 33/686. The gap is 1/98. The horizontal coordinates are Re(x) and Im(x). Each height is the magnitude of the degree-three coefficient for α = 3/2 and β = 1/14. The orange circle is the constant height 33/686. The proof gives the exact values at both endpoints.
+
+[Download the interactive 3D guide](https://raw.githubusercontent.com/DannyExperiments/generalized-brannan-counterexample/main/visualization/explorer.zip). Unzip and open `explorer.html` in a browser. Drag to rotate, or use the Turn and Tilt sliders.
+
 ## Stronger results
 
 The manuscript also proves:
